@@ -1,5 +1,5 @@
 +++
-title = "The Alan Parsons - Project Eye in the Sky"
+title = "The Alan Parsons Project - Eye in the Sky"
 date = "2026-11-04T13:41:02Z"
 draft = false
 week = 45
