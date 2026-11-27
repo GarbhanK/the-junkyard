@@ -1,5 +1,5 @@
 +++
-title = "Fine Jazz Dreams"
+title = "Fine - Jazz Dreams"
 date = "2026-10-28T13:35:02Z"
 draft = false
 week = 44
@@ -22,4 +22,3 @@ tags = [
 +++
 
 ![](../../images/covers/fine-jazz-dreams.jpg)
-
