@@ -1,6 +1,6 @@
 +++
 title = "Chuck Roth - Texture Songs"
-date = "2026-11-08T15:44:17Z"
+date = "2026-11-09T15:44:17Z"
 draft = false
 week = 46
 chosenby = "garbhan"
